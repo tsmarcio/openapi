@@ -1,0 +1,8 @@
+# Editores e sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Arquivos gerados localmente
+generated/

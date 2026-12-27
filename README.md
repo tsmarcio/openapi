@@ -1,19 +1,12 @@
-Essa API fornece diversos serviços com dados do Brasil, como:
+# OpenAPI — Especificação da BrasilAPI (cópia de estudo)
 
-Informações de bancos (/banks)
+Cópia de estudo do arquivo `openapi.json` que descreve a **BrasilAPI**, serviço com dados do Brasil: bancos (`/banks`), consultas de CNPJ e CEP, previsão do tempo e dados meteorológicos CPTEC/INPE, tabela FIPE, PIX, taxas econômicas, feriados nacionais, ISBN, NCM, IBGE, entre outros.
 
-Consultas de CNPJ e CEP
+> Este repositório **não é a API** nem código executável: é a especificação de um serviço de terceiros, guardada para estudo e integração. A fonte oficial e atualizada é a da própria BrasilAPI — confira lá antes de usar em projeto real, pois esta cópia pode estar desatualizada.
 
-Previsão do tempo e dados meteorológicos da CPTEC/INPE
+## Para que serve
+- Integrar a BrasilAPI em um sistema usando o contrato dos endpoints
+- Gerar documentação interativa com Swagger UI
+- Gerar clientes automáticos com Swagger Codegen ou OpenAPI Generator
 
-Dados da tabela FIPE (preços de veículos)
-
-Dados de PIX, taxas econômicas, feriados nacionais, ISBN, NCM, IBGE, entre outros.
-
-Esse arquivo é muito útil se você quiser:
-
-Integrar a BrasilAPI em seu sistema.
-
-Gerar automaticamente documentação interativa com Swagger UI.
-
-Criar clientes automáticos (em várias linguagens) usando ferramentas como Swagger Codegen ou OpenAPI Generator.
+Documentação de boas práticas em `docs/boas-praticas/`.

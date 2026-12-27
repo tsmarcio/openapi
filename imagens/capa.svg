@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="OpenAPI, integração com a BrasilAPI">
+  <rect width="1200" height="360" fill="#0B2A4A"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#F2C811"/>
+  <rect x="0" y="350" width="1200" height="10" fill="#F2C811"/>
+  <circle cx="1060" cy="70" r="130" fill="#123A63"/>
+  <circle cx="1130" cy="300" r="90" fill="#123A63"/>
+  <text x="70" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="#F2C811" letter-spacing="4">INTEGRAÇÃO DE SISTEMAS</text>
+  <text x="68" y="175" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="bold" fill="#FFFFFF">OpenAPI · Integração com a BrasilAPI</text>
+  <text x="70" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#D7E3F2">Contrato de API, consultas públicas do Brasil e exemplos de consumo</text>
+  <text x="70" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#D7E3F2">CEP · CNPJ · Bancos · FIPE · Feriados · Taxas · Pix</text>
+  <rect x="70" y="292" width="330" height="6" fill="#F2C811"/>
+  <text x="70" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">Márcio Teles</text>
+</svg>

@@ -4,6 +4,15 @@ Cópia de estudo do arquivo `openapi.json` que descreve a **BrasilAPI**, serviç
 
 > Este repositório **não é a API** nem código executável: é a especificação de um serviço de terceiros, guardada para estudo e integração. A fonte oficial e atualizada é a da própria BrasilAPI — confira lá antes de usar em projeto real, pois esta cópia pode estar desatualizada.
 
+## 🛠️ Ferramentas
+- OpenAPI
+- Swagger UI
+- Swagger Codegen / OpenAPI Generator
+- BrasilAPI (especificação de estudo)
+
+## 💻 Linguagens usadas
+- JSON
+
 ## Para que serve
 - Integrar a BrasilAPI em um sistema usando o contrato dos endpoints
 - Gerar documentação interativa com Swagger UI
